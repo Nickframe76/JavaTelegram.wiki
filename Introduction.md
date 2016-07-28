@@ -10,10 +10,10 @@ This one API uses only one dependecy which is JSON-java. You can use that one AP
 
 You'll need to add this dependency to your maven project:
 
-```
+```XML
    <dependency>
       <groupId>me.niccolomattei.api</groupId>
       <artifactId>telegram</artifactId>
       <version>1.2</version>
-    </dependency>
+   </dependency>
 ```
