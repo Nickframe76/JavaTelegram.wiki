@@ -14,7 +14,7 @@ public class SampleBot {
 }
 ```
 
-This is literally how small bot can be. I made the bot variable a constant, because your token should not change while operating with the bot.
+This is literally how small a bot can be. I made the bot variable a constant, because your token should not change while operating with the bot.
 
 `````bot.init();````` Initializes the bot. It is not *REALLY* necessary if your purpose is just to send a message. But if you want to be able to receive messages and stuff it is a requirement.
 
