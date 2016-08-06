@@ -14,6 +14,6 @@ You'll need to add this dependency to your maven project:
    <dependency>
       <groupId>me.niccolomattei.api</groupId>
       <artifactId>telegram</artifactId>
-      <version>1.2</version>
+      <version>LATEST</version>
    </dependency>
 ```
