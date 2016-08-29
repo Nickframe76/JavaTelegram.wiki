@@ -23,5 +23,5 @@ I've already shown you how to use TextComponent, now let's talk about RawText:
 >
 >_RawText_ is a more direct approach. You write the string and the bot will send the string you wrote as it is. You just >specify the ParsingMode.
 >```java
-> bot.sendMessage(ParsingMode.HTML, new RawText("<b>text</b>"));
+> bot.sendMessage( new RawText("<b>text</b>", ParsingMode.HTML), "chat_id");
 >```
