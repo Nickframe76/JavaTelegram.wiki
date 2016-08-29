@@ -7,7 +7,7 @@ JavaTelegram does support both Markup and Html for sending messages. You can use
 ```
 
 TextArea is the area in wich the Text is printend with that particular Markup.
-TextHyperlng is a special TextArea that represents a link and does not support any TextType.
+TextHyperlink is a special TextArea that represents a link and does not support any TextType.
 The text of this messagge will be printed like this:
 _'texttexttext...'_ just with the markup on.
 
