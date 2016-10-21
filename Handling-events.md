@@ -1,6 +1,6 @@
 Handling events in the API is very easy!
 
-To handle an event you'll need to create a class that implements the `EventHandler` interface. This interface does not have any methods to implement. It is just a way to indicate that the class your working with is supposed to have methods that handle events.
+To handle an event you'll need to create a class that implements the `EventHandler` interface. This interface does not have any methods to implement. It is just a way to indicate that the class you are working with is supposed to have methods that handle events.
 
 The empty body of the class should look like this:
 ```java
